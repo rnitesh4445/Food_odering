@@ -1,0 +1,27 @@
+.card:hover{
+    border: 1px solid rgb(231, 219, 219);
+    cursor: pointer;
+    transform: translateY(-10px);
+        /* lift up effect */
+        box-shadow: 0 12px 24px rgba(218, 212, 212, 0.25);/
+    
+}
+.card{
+    transition: all 0.3s ease;
+        /* smooth animation */
+        box-shadow: 0 4px 8px rgba(178, 173, 173, 0.15);
+        border-radius: 10px;
+        cursor: pointer;
+}
+.title{
+    font-size: 20px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.cuisines{
+    white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+}
